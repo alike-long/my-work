@@ -97,4 +97,5 @@ y1=rlist
 y2=Llist
 x1=t.arange(1,len(y1)+1,1)
 x2=t.arange(1,len(y2)+1,1)
+
 get_plt(x1,y1,x2,y2)
