@@ -9,6 +9,7 @@ import matplotlib.pyplot as plt
 bath_size=128
 Lr=0.3
 train_num=15
+wd=5e-5
 
 def get_data(bath_size):
     trasform_type=T.Compose([
@@ -38,7 +39,7 @@ def get_model():
                       nn.Linear(84,10))
     net.apply(init_weights)
     Loss=nn.CrossEntropyLoss()
-    train_pro=t.optim.SGD(net.parameters(),lr=Lr)
+    train_pro=t.optim.SGD(net.parameters(),lr=Lr,weight_decay=5e-5)
     return net,Loss,train_pro
 
 def get_plt(x1,y1,x2,y2):
